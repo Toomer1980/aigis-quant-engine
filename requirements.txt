@@ -1,0 +1,6 @@
+ccxt
+numpy
+python-dotenv
+requests
+rich
+websockets
