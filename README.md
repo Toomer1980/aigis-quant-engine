@@ -12,11 +12,11 @@ Part of the **Oracle Systems / SovereignCore** autonomous engineering portfolio 
 
 | Metric | Value |
 | :--- | :--- |
-| **Deduplicated Verified Files** | `18` (`17` Python / `1` PowerShell / `0` Linux-Bash / `0` Web-GLSL / `0` Android-Termux) |
+| **Deduplicated Verified Files** | `17` (`17` Python / `0` PowerShell / `0` Linux-Bash / `0` Web-GLSL / `0` Android-Termux) |
 | **Core Stack** | Python 3.11+, PowerShell 5.1, Async WebSockets, ccxt, SQLite |
 | **Security Posture** | Automated pre-commit secret firewall (`.env`, API keys, tokens, and SQLite databases excluded by design) |
 | **Quality Gate** | 100% Python AST compile-verified + PowerShell AST verified + GitHub Actions CI |
-| **Last Verified Sync** | `2026-12-17 18:00:37 EST` |
+| **Last Verified Sync** | `2026-12-18 09:01:51 EST` |
 
 ## Key Python Modules
 
@@ -37,10 +37,6 @@ Part of the **Oracle Systems / SovereignCore** autonomous engineering portfolio 
 - `src/python/quant_strategy_backtester.py`
 - `src/python/quantum_engine.py`
 - `src/python/treasury_and_4k_burst.py`
-
-## PowerShell Automation Scripts
-
-- `scripts/powershell/run_block10_treasury.ps1`
 
 ## Local Quick Start
 
