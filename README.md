@@ -12,11 +12,11 @@ Part of the **Oracle Systems / SovereignCore** autonomous engineering portfolio 
 
 | Metric | Value |
 | :--- | :--- |
-| **Deduplicated Verified Files** | `17` (`17` Python / `0` PowerShell / `0` Linux-Bash / `0` Web-GLSL / `0` Android-Termux) |
+| **Deduplicated Verified Files** | `19` (`19` Python / `0` PowerShell / `0` Linux-Bash / `0` Web-GLSL / `0` Android-Termux) |
 | **Core Stack** | Python 3.11+, PowerShell 5.1, Async WebSockets, ccxt, SQLite |
 | **Security Posture** | Automated pre-commit secret firewall (`.env`, API keys, tokens, and SQLite databases excluded by design) |
 | **Quality Gate** | 100% Python AST compile-verified + PowerShell AST verified + GitHub Actions CI |
-| **Last Verified Sync** | `2026-12-18 09:01:51 EST` |
+| **Last Verified Sync** | `2026-12-20 02:02:20 EST` |
 
 ## Key Python Modules
 
@@ -27,12 +27,14 @@ Part of the **Oracle Systems / SovereignCore** autonomous engineering portfolio 
 - `src/python/holo_projector.py`
 - `src/python/holo_viewport.py`
 - `src/python/ledger_bridge.py`
+- `src/python/ledger_db.py`
 - `src/python/monday_apex_hud.py`
 - `src/python/monday_apex_visual.py`
 - `src/python/monday_manifestation.py`
 - `src/python/monday_manifestation_v2.py`
 - `src/python/monday_manifestation_v3.py`
 - `src/python/monday_manifestation_v4.py`
+- `src/python/neural_controller.py`
 - `src/python/quant_arb_paper_sim.py`
 - `src/python/quant_strategy_backtester.py`
 - `src/python/quantum_engine.py`
